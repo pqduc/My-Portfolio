@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f1115" />
+  <meta name="description" content="Pham Duc — Game Designer Portfolio & Interactive CV" />
+  <title>Pham Duc — Game Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow--top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--mid" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="app-main" class="site-main">
+    <section id="about" class="section section--hero" aria-labelledby="hero-heading"></section>
+    <section id="experience" class="section" aria-labelledby="experience-heading"></section>
+    <section id="projects" class="section" aria-labelledby="projects-heading"></section>
+    <section id="skills" class="section" aria-labelledby="skills-heading"></section>
+    <section id="education" class="section" aria-labelledby="education-heading"></section>
+    <section id="contact" class="section section--contact" aria-labelledby="contact-heading"></section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

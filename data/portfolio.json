@@ -1,0 +1,715 @@
+{
+  "meta": {
+    "defaultLang": "en",
+    "supportedLangs": ["en", "vi"],
+    "title": {
+      "en": "Pham Duc — Game Designer | Portfolio & Interactive CV",
+      "vi": "Pham Duc — Game Designer | Hồ Sơ Năng Lực & CV Tương Tác"
+    },
+    "description": {
+      "en": "Portfolio and interactive CV of Game Designer Pham Quang Duc (Pham Duc) — 4 years of experience across Casual, Puzzle, Board, Bingo, Midcore, and Slot Casino titles.",
+      "vi": "Portfolio và CV tương tác của Game Designer Phạm Quang Đức (Pham Duc) — 4 năm kinh nghiệm thiết kế game Casual, Puzzle, Board, Bingo, Midcore và Slot Casino."
+    }
+  },
+  "assets": {
+    "avatar": "assets/avatar.jpg",
+    "cvPdf": "assets/CV- PHAM QUANG DUC.pdf"
+  },
+  "profile": {
+    "displayName": "Pham Duc",
+    "fullName": "Pham Quang Duc",
+    "monogram": "PD",
+    "role": {
+      "en": "Game Designer",
+      "vi": "Game Designer"
+    },
+    "availability": {
+      "en": "Available for Game Designer roles",
+      "vi": "Sẵn sàng cho vị trí Game Designer"
+    },
+    "location": {
+      "en": "Gia Dinh, Ho Chi Minh City",
+      "vi": "Gia Định, TP. Hồ Chí Minh"
+    },
+    "email": "oneduc18999@gmail.com",
+    "phone": "+84 793177764",
+    "phoneHref": "tel:+84793177764",
+    "linkedin": "https://www.linkedin.com/in/piplist/",
+    "linkedinLabel": "linkedin.com/in/piplist",
+    "summary": {
+      "en": "Game Designer with 4 years of experience in core systems, feature specs, and live-ops across 2D/3D titles. Backed by a QA mindset to catch edge cases early and align cross-functional teams from concept to launch.",
+      "vi": "Game Designer với 4 năm kinh nghiệm thiết kế hệ thống cốt lõi, đặc tả tính năng và vận hành live-ops trên các dự án 2D/3D. Kết hợp tư duy QA để phát hiện sớm edge cases và đồng bộ đội ngũ liên chức năng từ ý tưởng đến phát hành."
+    },
+    "focusNote": {
+      "en": "Systems · Economy · UI/UX Wireframes · Live-Ops",
+      "vi": "Hệ thống · Kinh tế game · Wireframe UI/UX · Live-Ops"
+    }
+  },
+  "nav": {
+    "items": [
+      { "id": "about", "label": { "en": "About", "vi": "Giới thiệu" } },
+      { "id": "experience", "label": { "en": "Experience", "vi": "Kinh nghiệm" } },
+      { "id": "projects", "label": { "en": "Projects", "vi": "Dự án" } },
+      { "id": "skills", "label": { "en": "Skills", "vi": "Kỹ năng" } },
+      { "id": "education", "label": { "en": "Education", "vi": "Học vấn" } },
+      { "id": "contact", "label": { "en": "Contact", "vi": "Liên hệ" } }
+    ],
+    "menuAriaLabel": {
+      "en": "Toggle navigation menu",
+      "vi": "Mở hoặc đóng menu điều hướng"
+    },
+    "langAriaLabel": {
+      "en": "Switch language",
+      "vi": "Chuyển đổi ngôn ngữ"
+    }
+  },
+  "hero": {
+    "ctaPrimary": {
+      "en": "Download CV (PDF)",
+      "vi": "Tải CV (PDF)"
+    },
+    "ctaSecondary": {
+      "en": "Explore Projects",
+      "vi": "Xem Dự Án"
+    },
+    "ctaLinkedIn": {
+      "en": "LinkedIn",
+      "vi": "LinkedIn"
+    },
+    "ctaContact": {
+      "en": "Contact for work",
+      "vi": "Liên hệ công việc"
+    },
+    "avatarAlt": {
+      "en": "Portrait of Pham Duc, Game Designer",
+      "vi": "Ảnh chân dung Pham Duc, Game Designer"
+    },
+    "quickMeta": {
+      "roleLabel": { "en": "Role", "vi": "Vai trò" },
+      "locationLabel": { "en": "Base", "vi": "Địa điểm" },
+      "experienceLabel": { "en": "Track", "vi": "Lộ trình" },
+      "experienceValue": { "en": "QA/QC → Game Designer", "vi": "QA/QC → Game Designer" }
+    }
+  },
+  "quickStats": [
+    {
+      "value": { "en": "4 Years", "vi": "4 Năm" },
+      "label": { "en": "Game Industry Experience", "vi": "Kinh Nghiệm Ngành Game" },
+      "detail": { "en": "QA/QC foundation to full-cycle Game Designer", "vi": "Từ nền tảng QA/QC đến Game Designer toàn quy trình" }
+    },
+    {
+      "value": { "en": "16 Titles", "vi": "16 Tựa Game" },
+      "label": { "en": "2D & 3D Productions", "vi": "Dự Án 2D & 3D" },
+      "detail": { "en": "13 DCD Creative icons showcased + 3 Topebox credits", "vi": "13 dự án tại DCD Creative + 3 dự án tại Topebox" }
+    },
+    {
+      "value": { "en": "6 Genres", "vi": "6 Thể Loại" },
+      "label": { "en": "Multi-Genre Versatility", "vi": "Đa Dạng Thể Loại" },
+      "detail": { "en": "Casual · Puzzle · Board · Bingo · Midcore · Slot Casino", "vi": "Casual · Puzzle · Board · Bingo · Midcore · Slot Casino" }
+    },
+    {
+      "value": { "en": "Concept → Live", "vi": "Ý Tưởng → Live" },
+      "label": { "en": "End-to-End Ownership", "vi": "Vận Hành Toàn Quy Trình" },
+      "detail": { "en": "GDDs, wireframes, AI prototyping, tracking & build sign-off", "vi": "GDD, wireframe, prototype AI, tracking & nghiệm thu bản dựng" }
+    }
+  ],
+  "genreLegend": [
+    { "id": "puzzle", "color": "cyan", "label": { "en": "Puzzle", "vi": "Puzzle" } },
+    { "id": "board", "color": "emerald", "label": { "en": "Board", "vi": "Board" } },
+    { "id": "casual", "color": "amber", "label": { "en": "Casual", "vi": "Casual" } },
+    { "id": "bingo", "color": "pink", "label": { "en": "Bingo", "vi": "Bingo" } },
+    { "id": "midcore", "color": "violet", "label": { "en": "Midcore / RPG", "vi": "Midcore / RPG" } },
+    { "id": "casino", "color": "gold", "label": { "en": "Slot Casino", "vi": "Slot Casino" } },
+    { "id": "qa", "color": "slate", "label": { "en": "QA / QC", "vi": "QA / QC" } }
+  ],
+  "sections": {
+    "experience": {
+      "eyebrow": { "en": "Career Timeline", "vi": "Hành Trình Nghề Nghiệp" },
+      "title": { "en": "Work Experience", "vi": "Kinh Nghiệm Làm Việc" },
+      "subtitle": {
+        "en": "Progression from QA/QC verification into end-to-end game systems, feature specs, and cross-team production alignment.",
+        "vi": "Hành trình phát triển từ kiểm thử QA/QC sang thiết kế hệ thống game, đặc tả tính năng và điều phối sản xuất liên phòng ban."
+      },
+      "legendLabel": { "en": "Genre & Domain Legend", "vi": "Chú Giải Màu Thể Loại & Lĩnh Vực" },
+      "projectsLabel": { "en": "Key Titles", "vi": "Dự Án Tiêu Biểu" }
+    },
+    "projects": {
+      "eyebrow": { "en": "Game Catalog", "vi": "Danh Mục Dự Án" },
+      "title": { "en": "Shipped & Prototyped Projects", "vi": "Dự Án Đã Phát Hành & Thử Nghiệm" },
+      "subtitle": {
+        "en": "Sorted by Google Play downloads across all 13 shipped DCD Creative titles, alongside earlier Topebox credits.",
+        "vi": "Sắp xếp theo số lượt tải trên Google Play của toàn bộ 13 tựa game DCD Creative, cùng các dự án trước đó tại Topebox."
+      },
+      "storeCta": { "en": "Google Play", "vi": "Google Play" },
+      "statusLive": { "en": "Live on Store", "vi": "Đang phát hành" },
+      "statusArchived": { "en": "Archived / Prototype", "vi": "Lưu trữ / Prototype" },
+      "topeboxTitle": { "en": "Additional Credits at Topebox", "vi": "Dự Án Đã Tham Gia Tại Topebox" },
+      "topeboxSubtitle": {
+        "en": "Live-ops, level design, and feature spec contributions during 2023 – 07/2024.",
+        "vi": "Đóng góp về vận hành live-ops, thiết kế màn chơi và đặc tả tính năng giai đoạn 2023 – 07/2024."
+      },
+      "emptyState": {
+        "en": "No projects match this filter.",
+        "vi": "Không có dự án nào thuộc bộ lọc này."
+      },
+      "showMore": {
+        "en": "Show more ({count})",
+        "vi": "Xem thêm ({count})"
+      },
+      "showLess": {
+        "en": "Show less",
+        "vi": "Thu gọn"
+      }
+    },
+    "skills": {
+      "eyebrow": { "en": "Capabilities", "vi": "Năng Lực Chuyên Môn" },
+      "title": { "en": "Skills & Toolstack", "vi": "Kỹ Năng & Công Cụ" },
+      "subtitle": {
+        "en": "Core design craft paired with structured documentation, team coordination, and practical prototyping tools.",
+        "vi": "Chuyên môn thiết kế cốt lõi kết hợp quy trình tài liệu rõ ràng, phối hợp nhóm và bộ công cụ dựng nguyên mẫu thực chiến."
+      }
+    },
+    "education": {
+      "eyebrow": { "en": "Academic Background", "vi": "Nền Tảng Học Vấn" },
+      "title": { "en": "Education", "vi": "Học Vấn" }
+    },
+    "contact": {
+      "eyebrow": { "en": "Get in Touch", "vi": "Kết Nối" },
+      "title": { "en": "Let's Build Great Games", "vi": "Cùng Xây Dựng Sản Phẩm Game Chất Lượng" },
+      "subtitle": {
+        "en": "Open to Game Designer opportunities across mobile casual, puzzle, board, midcore, and social casino teams.",
+        "vi": "Sẵn sàng trao đổi cho vị trí Game Designer tại các đội ngũ game mobile casual, puzzle, board, midcore và social casino."
+      }
+    }
+  },
+  "experience": [
+    {
+      "id": "dcd-creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "company": "DCD Creative",
+      "period": { "en": "08/2024 – 12/2026", "vi": "08/2024 – 12/2026" },
+      "genres": ["casual", "puzzle", "board", "bingo", "midcore", "casino"],
+      "bullets": {
+        "en": [
+          "Worked as Game Designer across a wide range of 2D and 3D projects spanning Casual, Puzzle, Board, Bingo, Midcore, and Slot Casino, owning core mechanics, live-ops features, GDDs, flowcharts, and tracking plans to improve retention and ad performance.",
+          "Built prototypes and UI/UX wireframes while leveraging AI workflows to accelerate concept validation.",
+          "Coordinated daily workflows across Dev, Art, Animation, and Server teams—tracking milestones, approving builds/finals, and resolving cross-team dependencies."
+        ],
+        "vi": [
+          "Đảm nhận vai trò Game Designer trên nhiều dự án 2D và 3D thuộc các thể loại Casual, Puzzle, Board, Bingo, Midcore và Slot Casino; trực tiếp phụ trách cơ chế cốt lõi, tính năng live-ops, GDD, flowchart và kế hoạch tracking nhằm cải thiện retention và hiệu quả quảng cáo.",
+          "Xây dựng prototype và wireframe UI/UX kết hợp quy trình ứng dụng AI để rút ngắn thời gian kiểm chứng ý tưởng.",
+          "Điều phối công việc hằng ngày giữa các nhóm Dev, Art, Animation và Server — theo dõi tiến độ milestone, nghiệm thu bản dựng/bản hoàn thiện và tháo gỡ phụ thuộc liên phòng ban."
+        ]
+      },
+      "featuredTitles": [
+        "Ball Connect",
+        "Zen Bless: Relaxing Puzzle",
+        "Bridge Constructor",
+        "Tangle Master: Cat 3D",
+        "Jackpot Riches - Casino Slots",
+        "Zolyzo: Vegas Slots"
+      ]
+    },
+    {
+      "id": "topebox-gd",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "company": "Topebox",
+      "period": { "en": "2023 – 07/2024", "vi": "2023 – 07/2024" },
+      "genres": ["midcore", "casual"],
+      "bullets": {
+        "en": [
+          "Aligned scope, timelines, and delivery goals with stakeholders across product, art, and engineering.",
+          "Authored clear feature and event-tracking specifications to keep cross-discipline implementation consistent.",
+          "Operated IAP and reward configurations where applicable, and supported level and feature handoffs through production."
+        ],
+        "vi": [
+          "Đồng bộ phạm vi tính năng, tiến độ và mục tiêu bàn giao với các bên liên quan từ sản phẩm, mỹ thuật đến kỹ thuật.",
+          "Soạn thảo tài liệu đặc tả tính năng và kế hoạch tracking sự kiện rõ ràng giúp đội ngũ triển khai nhất quán.",
+          "Vận hành cấu hình IAP/phần thưởng theo từng sản phẩm và hỗ trợ bàn giao màn chơi cũng như tính năng xuyên suốt quá trình sản xuất."
+        ]
+      },
+      "featuredTitles": [
+        "Gun & Dungeon (RPG — GD Operations)",
+        "Mimiland (MMORPG / Social)",
+        "Infinity Sky (Midcore / Casual, Level Design)"
+      ]
+    },
+    {
+      "id": "topebox-qa",
+      "role": { "en": "Game Tester (QA/QC)", "vi": "Game Tester (QA/QC)" },
+      "company": "Topebox",
+      "period": { "en": "2022 – 2023", "vi": "2022 – 2023" },
+      "genres": ["qa"],
+      "bullets": {
+        "en": [
+          "Partnered with Dev, GD, product teammates, and PMs to verify builds prior to milestone and release sign-offs.",
+          "Wrote structured test cases, filed clear reproduction bug reports, and executed ad-hoc, compatibility, and black-box testing.",
+          "Developed the edge-case mindset and system-validation discipline carried directly into Game Design."
+        ],
+        "vi": [
+          "Phối hợp chặt chẽ cùng Dev, GD, các thành viên sản phẩm và PM để kiểm định bản dựng trước các mốc bàn giao và phát hành.",
+          "Xây dựng test case có hệ thống, báo cáo lỗi kèm bước tái hiện chi tiết và thực hiện kiểm thử ad-hoc, tương thích và black-box.",
+          "Hình thành tư duy bắt sớm edge cases và kỷ luật kiểm chứng hệ thống, áp dụng trực tiếp vào công việc Game Designer."
+        ]
+      },
+      "featuredTitles": []
+    }
+  ],
+  "projectFilters": [
+    { "id": "all", "label": { "en": "All", "vi": "Tất cả" } },
+    { "id": "puzzle", "label": { "en": "Puzzle", "vi": "Puzzle" } },
+    { "id": "board-casual", "label": { "en": "Board & Casual", "vi": "Board & Casual" } },
+    { "id": "midcore-action", "label": { "en": "Midcore & Action", "vi": "Midcore & Hành động" } },
+    { "id": "slot-casino", "label": { "en": "Slot Casino", "vi": "Slot Casino" } }
+  ],
+  "projects": [
+    {
+      "id": "ball-connect",
+      "title": "Ball Connect",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Ball Connect.png",
+      "filterCategory": "puzzle",
+      "genreKey": "puzzle",
+      "genreTag": { "en": "Puzzle", "vi": "Puzzle" },
+      "downloadsCount": 532103,
+      "downloadsLabel": { "en": "500K+ Downloads", "vi": "500K+ Lượt tải" },
+      "summary": {
+        "en": "Color-matching path connection puzzle featuring progressive grid layouts, core rule balancing, and ad-friendly session pacing.",
+        "vi": "Game giải đố nối màu trên lưới với độ khó tăng tiến, cân bằng luật chơi cốt lõi và nhịp phiên chơi tối ưu hiển thị quảng cáo."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.bcn.ball.connect"
+    },
+    {
+      "id": "jackpot-riches",
+      "title": "Jackpot Riches - Casino Slots",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Jackpot Riches.png",
+      "filterCategory": "slot-casino",
+      "genreKey": "casino",
+      "genreTag": { "en": "Slot Casino", "vi": "Slot Casino" },
+      "downloadsCount": 436748,
+      "downloadsLabel": { "en": "100K+ Downloads", "vi": "100K+ Lượt tải" },
+      "summary": {
+        "en": "Social Vegas-style slot title covering feature specs, bonus triggers, reward pacing, and live-ops event planning.",
+        "vi": "Tựa game slot casino phong cách Vegas với thiết kế đặc tả tính năng, vòng thưởng bonus, nhịp phần thưởng và sự kiện live-ops."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.eg.jackpot.riches.slot"
+    },
+    {
+      "id": "bridge-constructor",
+      "title": "Bridge Constructor",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Bridge Constructor.png",
+      "filterCategory": "board-casual",
+      "genreKey": "casual",
+      "genreTag": { "en": "Casual", "vi": "Casual" },
+      "downloadsCount": 313109,
+      "downloadsLabel": { "en": "100K+ Downloads", "vi": "100K+ Lượt tải" },
+      "summary": {
+        "en": "One-tap casual bridge-building challenge built around crisp timing feedback, difficulty ramps, and quick replay loops.",
+        "vi": "Game casual xây cầu một chạm tập trung vào phản hồi căn thời điểm chuẩn xác, đường cong độ khó và vòng lặp chơi lại nhanh."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.brc.bridge.constructor"
+    },
+    {
+      "id": "zen-bless",
+      "title": "Zen Bless: Relaxing Puzzle",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Zen Bless.png",
+      "filterCategory": "puzzle",
+      "genreKey": "puzzle",
+      "genreTag": { "en": "Match-3 Puzzle", "vi": "Match-3 Puzzle" },
+      "downloadsCount": 244370,
+      "downloadsLabel": { "en": "100K+ Downloads", "vi": "100K+ Lượt tải" },
+      "summary": {
+        "en": "Relaxing match-3 tile puzzle designed around calming pacing, clear visual onboarding, and steady retention loops.",
+        "vi": "Game giải đố match-3 phong cách thư giãn, tập trung vào nhịp độ êm dịu, hướng dẫn trực quan và vòng lặp giữ chân ổn định."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.zbr.zen.bless.relaxing.puzzle"
+    },
+    {
+      "id": "nut-sort",
+      "title": "Nut sort",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Nut sort.png",
+      "filterCategory": "puzzle",
+      "genreKey": "puzzle",
+      "genreTag": { "en": "Offline Sorting Puzzle", "vi": "Puzzle Phân Loại Offline" },
+      "downloadsCount": 228939,
+      "downloadsLabel": { "en": "100K+ Downloads", "vi": "100K+ Lượt tải" },
+      "summary": {
+        "en": "Color-sorting nut-and-bolt puzzle with escalating stack complexity, hint/undo utility design, and tactile feedback specs.",
+        "vi": "Game giải đố phân loại đai ốc theo màu với độ phức tạp tăng dần, thiết kế tính năng gợi ý/hoàn tác và phản hồi thao tác mượt."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.nst.nut.sort"
+    },
+    {
+      "id": "celestial-blast",
+      "title": "Celestial Blast",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Celestial Blast.png",
+      "filterCategory": "midcore-action",
+      "genreKey": "midcore",
+      "genreTag": { "en": "Arcade Action", "vi": "Hành động Arcade" },
+      "downloadsCount": 215636,
+      "downloadsLabel": { "en": "100K+ Downloads", "vi": "100K+ Lượt tải" },
+      "summary": {
+        "en": "Cosmic arcade blasting game featuring weapon upgrade specs, planet destruction feedback, and snappy stage flow.",
+        "vi": "Game bắn phá hành tinh phong cách arcade với hệ thống nâng cấp vũ khí, hiệu ứng phá hủy đã mắt và nhịp màn chơi nhanh."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.kns.knife.strike"
+    },
+    {
+      "id": "planet-extinction",
+      "title": "Planet Extinction",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Planet Extinction.png",
+      "filterCategory": "board-casual",
+      "genreKey": "casual",
+      "genreTag": { "en": "Casual Sim", "vi": "Mô phỏng Casual" },
+      "downloadsCount": 110340,
+      "downloadsLabel": { "en": "100K+ Downloads", "vi": "100K+ Lượt tải" },
+      "summary": {
+        "en": "Casual cosmic destruction sandbox centered on intuitive tool unlocks, escalating spectacle, and accessible core sessions.",
+        "vi": "Game mô phỏng hủy diệt hành tinh theo hướng casual với cơ chế mở khóa vũ khí trực quan, hiệu ứng mãn nhãn và phiên chơi dễ tiếp cận."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.pex.planet.extinction"
+    },
+    {
+      "id": "ball-destroy",
+      "title": "Ball Destroy",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Ball Destroy.png",
+      "filterCategory": "board-casual",
+      "genreKey": "casual",
+      "genreTag": { "en": "Casual Arcade", "vi": "Arcade Casual" },
+      "downloadsCount": 86969,
+      "downloadsLabel": { "en": "50K+ Downloads", "vi": "50K+ Lượt tải" },
+      "summary": {
+        "en": "Fast arcade physics destruction concept designed for immediate pickup-and-play clarity and short-session replayability.",
+        "vi": "Dự án casual phá hủy vật lý nhịp nhanh, tối ưu khả năng hiểu ngay lập tức và tạo động lực chơi lại trong phiên ngắn."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=game.bb.ball.blast"
+    },
+    {
+      "id": "tangle-master-cat-3d",
+      "title": "Tangle Master: Cat 3D",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Tangle Master.png",
+      "filterCategory": "puzzle",
+      "genreKey": "puzzle",
+      "genreTag": { "en": "3D Puzzle", "vi": "Puzzle 3D" },
+      "downloadsCount": 76977,
+      "downloadsLabel": { "en": "50K+ Downloads", "vi": "50K+ Lượt tải" },
+      "summary": {
+        "en": "3D rope-untangling puzzle with cat-themed twists, spatial knot progression, booster flow, and feature documentation.",
+        "vi": "Game giải đố gỡ dây 3D chủ đề mèo với cấu trúc nút thắt không gian tăng tiến, luồng booster và đặc tả tính năng chi tiết."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.tmc.tangle.master.cat"
+    },
+    {
+      "id": "monsters-hunt",
+      "title": "Monsters Hunt",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Monsters Hunt.png",
+      "filterCategory": "midcore-action",
+      "genreKey": "midcore",
+      "genreTag": { "en": "Midcore Action", "vi": "Hành động Midcore" },
+      "downloadsCount": 75894,
+      "downloadsLabel": { "en": "50K+ Downloads", "vi": "50K+ Lượt tải" },
+      "summary": {
+        "en": "Action monster-hunting title focused on combat loop tuning, enemy wave pacing, and clear progression milestones.",
+        "vi": "Game hành động săn quái vật tập trung tinh chỉnh vòng lặp chiến đấu, nhịp đợt quái và cột mốc nâng cấp rõ ràng."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=game.mh.monsters.hunt"
+    },
+    {
+      "id": "state-conquer",
+      "title": "State Conquer",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/State Conquer.png",
+      "filterCategory": "midcore-action",
+      "genreKey": "midcore",
+      "genreTag": { "en": "Midcore Strategy", "vi": "Chiến thuật Midcore" },
+      "downloadsCount": 9042,
+      "downloadsLabel": { "en": "5K+ Downloads", "vi": "5K+ Lượt tải" },
+      "summary": {
+        "en": "Fast-paced territory conquest strategy game balancing unit dispatch rates, map choke points, and upgrade progression.",
+        "vi": "Game chiến thuật chiếm lãnh thổ nhịp nhanh, cân bằng tốc độ điều quân, điểm nghẽn bản đồ và tiến trình nâng cấp."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=gem.bdc.brain.invasion"
+    },
+    {
+      "id": "zolyzo-vegas-slots",
+      "title": "Zolyzo: Vegas Slots",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Zolyzo.png",
+      "filterCategory": "slot-casino",
+      "genreKey": "casino",
+      "genreTag": { "en": "Social Casino Slots", "vi": "Social Casino Slots" },
+      "downloadsCount": 7928,
+      "downloadsLabel": { "en": "5K+ Downloads", "vi": "5K+ Lượt tải" },
+      "highlight": { "en": "Latest Title", "vi": "Dự án mới nhất" },
+      "summary": {
+        "en": "Social slot experience spanning themed machine concepts, progression chests, daily challenges, and UI/UX wireframes.",
+        "vi": "Trải nghiệm slot casino đa chủ đề với hệ thống rương tiến trình, thử thách hằng ngày và wireframe UI/UX đồng bộ."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.zolyzo.vegasslots&gl=us"
+    },
+    {
+      "id": "block-puzzle",
+      "title": "Block Puzzle: Combo Puzzle",
+      "studio": "DCD Creative",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Block Puzzle.png",
+      "filterCategory": "board-casual",
+      "genreKey": "board",
+      "genreTag": { "en": "Board / Puzzle", "vi": "Board / Puzzle" },
+      "downloadsCount": 2368,
+      "downloadsLabel": { "en": "1K+ Downloads", "vi": "1K+ Lượt tải" },
+      "summary": {
+        "en": "Classic grid board puzzle emphasizing combo clear scoring, piece-generation fairness, and clean HUD usability.",
+        "vi": "Game xếp khối trên bàn cờ lưới chú trọng điểm combo, thuật toán sinh mảnh hợp lý và giao diện HUD gọn gàng dễ đọc."
+      },
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.block.puzzle.combo.puzzle"
+    }
+  ],
+  "topeboxCredits": [
+    {
+      "id": "gun-and-dungeon",
+      "title": "Gun & Dungeon",
+      "studio": "Topebox",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "genreKey": "midcore",
+      "genreTag": { "en": "RPG — GD Operations", "vi": "RPG — Vận hành GD" },
+      "summary": {
+        "en": "Supported live operations, reward/IAP configuration, and feature tracking specifications across product updates.",
+        "vi": "Tham gia vận hành live-ops, cấu hình phần thưởng/IAP và tài liệu tracking tính năng qua các bản cập nhật."
+      },
+      "storeUrl": ""
+    },
+    {
+      "id": "mimiland",
+      "title": "Mimiland",
+      "studio": "Topebox",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "genreKey": "midcore",
+      "genreTag": { "en": "MMORPG / Social", "vi": "MMORPG / Social" },
+      "summary": {
+        "en": "Contributed feature specs, cross-team alignment with art and engineering, and structured milestone handoffs.",
+        "vi": "Đóng góp đặc tả tính năng, đồng bộ tiến độ giữa mỹ thuật và kỹ thuật cùng bàn giao milestone bài bản."
+      },
+      "storeUrl": ""
+    },
+    {
+      "id": "infinity-sky",
+      "title": "Infinity Sky",
+      "studio": "Topebox",
+      "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "genreKey": "casual",
+      "genreTag": { "en": "Midcore / Casual", "vi": "Midcore / Casual" },
+      "summary": {
+        "en": "Designed levels, tuned stage difficulty progression, and coordinated feature handoffs with engineering and QA.",
+        "vi": "Thiết kế màn chơi, tinh chỉnh đường cong độ khó và phối hợp bàn giao tính năng cùng đội ngũ kỹ thuật và QA."
+      },
+      "storeUrl": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": "core-skills",
+      "icon": "compass",
+      "title": { "en": "Core Game Design", "vi": "Thiết Kế Game Cốt Lõi" },
+      "items": {
+        "en": [
+          "Game Design Documents (GDDs)",
+          "System & Economy Balancing",
+          "Game UI/UX Wireframing",
+          "Game Market Research",
+          "Live-Ops Features & Reward Loops",
+          "Event Tracking & Flowcharts"
+        ],
+        "vi": [
+          "Tài liệu thiết kế game (GDD)",
+          "Cân bằng hệ thống & kinh tế game",
+          "Thiết kế Wireframe UI/UX Game",
+          "Nghiên cứu thị trường Game",
+          "Tính năng Live-Ops & vòng lặp phần thưởng",
+          "Kế hoạch Tracking sự kiện & Flowchart"
+        ]
+      }
+    },
+    {
+      "id": "management-skills",
+      "icon": "layers",
+      "title": { "en": "Production & Collaboration", "vi": "Sản Xuất & Phối Hợp Nhóm" },
+      "items": {
+        "en": [
+          "Team & Production Management",
+          "Dev, Art, Animation & Server Alignment",
+          "Build Verification & Final Approval",
+          "QA/QC Edge-Case Mindset",
+          "Teamwork & Fast Learning",
+          "Problem Solving"
+        ],
+        "vi": [
+          "Quản lý nhóm & tiến độ sản xuất",
+          "Điều phối liên nhóm Dev, Art, Animation & Server",
+          "Nghiệm thu bản dựng & kiểm duyệt bản cuối",
+          "Tư duy QA/QC bắt sớm edge cases",
+          "Làm việc nhóm & học hỏi nhanh",
+          "Giải quyết vấn đề"
+        ]
+      }
+    },
+    {
+      "id": "tools-workflow",
+      "icon": "wrench",
+      "title": { "en": "Tools & Workflows", "vi": "Công Cụ & Quy Trình" },
+      "items": {
+        "en": [
+          "Google Sheets & Excel (Balancing)",
+          "Figma (UI/UX Wireframes)",
+          "Unity (Prototyping & Build Review)",
+          "Google Docs & Notion (Specs & GDDs)",
+          "Draw.io (System Flowcharts)",
+          "AI Workflows (Rapid Concept Validation)"
+        ],
+        "vi": [
+          "Google Sheets & Excel (Cân bằng chỉ số)",
+          "Figma (Wireframe UI/UX)",
+          "Unity (Dựng Prototype & Kiểm tra Build)",
+          "Google Docs & Notion (Đặc tả & GDD)",
+          "Draw.io (Sơ đồ luồng hệ thống)",
+          "Quy trình AI (Kiểm chứng ý tưởng nhanh)"
+        ]
+      }
+    }
+  ],
+  "education": {
+    "school": "Van Lang University (VLU)",
+    "degree": {
+      "en": "Bachelor's Degree in Information Technology",
+      "vi": "Cử nhân Công nghệ Thông tin"
+    },
+    "graduationLabel": {
+      "en": "Graduated 2022",
+      "vi": "Tốt nghiệp năm 2022"
+    },
+    "note": {
+      "en": "Technical IT background supports clear client/server handoffs, structured data modeling for game economies, and practical collaboration with engineering teams.",
+      "vi": "Nền tảng Công nghệ Thông tin giúp trao đổi mượt mà giữa client/server, cấu trúc dữ liệu kinh tế game chặt chẽ và phối hợp hiệu quả với đội ngũ lập trình."
+    }
+  },
+  "contact": {
+    "directTitle": { "en": "Direct Channels", "vi": "Kênh Liên Hệ Trực Tiếp" },
+    "copyLabel": { "en": "Copy", "vi": "Sao chép" },
+    "copiedLabel": { "en": "Copied", "vi": "Đã sao chép" },
+    "openLabel": { "en": "Open", "vi": "Mở liên kết" },
+    "cvCardTitle": { "en": "Resume PDF", "vi": "Hồ Sơ CV (PDF)" },
+    "cvCardAction": { "en": "Download PDF", "vi": "Tải bản PDF" },
+    "channels": {
+      "emailLabel": { "en": "Email", "vi": "Email" },
+      "phoneLabel": { "en": "Phone", "vi": "Điện thoại" },
+      "linkedinLabel": { "en": "LinkedIn", "vi": "LinkedIn" },
+      "locationLabel": { "en": "Location", "vi": "Khu vực" }
+    },
+    "form": {
+      "endpoint": "https://formsubmit.co/ajax/oneduc18999@gmail.com",
+      "title": { "en": "Send Me an Email", "vi": "Gửi Mail cho tôi" },
+      "subtitle": {
+        "en": "Send a message straight to my inbox (oneduc18999@gmail.com) directly from this form.",
+        "vi": "Gửi tin nhắn trực tiếp đến hộp thư của tôi (oneduc18999@gmail.com) ngay trên biểu mẫu này."
+      },
+      "nameLabel": { "en": "Your Name", "vi": "Họ và tên" },
+      "namePlaceholder": { "en": "Alex Nguyen", "vi": "Nguyễn Văn A" },
+      "emailLabel": { "en": "Your Email", "vi": "Email của bạn" },
+      "emailPlaceholder": { "en": "hiring@studio.com", "vi": "tuyendung@studio.com" },
+      "companyLabel": { "en": "Studio / Role (Optional)", "vi": "Studio / Vị trí (Tùy chọn)" },
+      "companyPlaceholder": { "en": "Producer at Mobile Studio", "vi": "Producer tại Studio Game" },
+      "messageLabel": { "en": "Message", "vi": "Nội dung" },
+      "messagePlaceholder": {
+        "en": "Hi Pham Duc, we'd love to discuss a Game Designer opportunity...",
+        "vi": "Chào Pham Duc, chúng tôi muốn trao đổi về vị trí Game Designer..."
+      },
+      "submitBtn": { "en": "SEND", "vi": "SEND" },
+      "sendingBtn": { "en": "SENDING...", "vi": "ĐANG GỬI..." },
+      "fieldErrors": {
+        "nameRequired": {
+          "en": "Required — enter your name.",
+          "vi": "Bắt buộc — nhập họ và tên."
+        },
+        "emailRequired": {
+          "en": "Required — enter your email.",
+          "vi": "Bắt buộc — nhập email của bạn."
+        },
+        "emailInvalid": {
+          "en": "Invalid email format (e.g. name@studio.com).",
+          "vi": "Sai định dạng email (ví dụ: ten@studio.com)."
+        },
+        "messageRequired": {
+          "en": "Required — enter your message.",
+          "vi": "Bắt buộc — nhập nội dung tin nhắn."
+        }
+      },
+      "statusNotices": {
+        "missingFields": {
+          "en": "Some required fields are incomplete — please check the highlighted boxes.",
+          "vi": "Thiếu thông tin bắt buộc — vui lòng kiểm tra các ô được đánh dấu."
+        },
+        "invalidEmailOnly": {
+          "en": "Email format is invalid — please check the highlighted email box.",
+          "vi": "Email sai định dạng — vui lòng kiểm tra lại ô email được đánh dấu."
+        },
+        "missingAndInvalidEmail": {
+          "en": "Missing required info and invalid email — please check the highlighted boxes.",
+          "vi": "Thiếu thông tin và email sai định dạng — vui lòng kiểm tra các ô được đánh dấu."
+        },
+        "sending": {
+          "en": "Sending your email to oneduc18999@gmail.com...",
+          "vi": "Đang gửi mail đến oneduc18999@gmail.com..."
+        },
+        "sendSuccess": {
+          "en": "Email sent successfully to oneduc18999@gmail.com! Thank you for reaching out.",
+          "vi": "Đã gửi mail thành công đến oneduc18999@gmail.com! Cảm ơn bạn đã liên hệ."
+        },
+        "sendError": {
+          "en": "Could not send right now. Please try again or email oneduc18999@gmail.com directly.",
+          "vi": "Không thể gửi lúc này. Vui lòng thử lại hoặc gửi trực tiếp tới oneduc18999@gmail.com."
+        }
+      }
+    }
+  },
+  "footer": {
+    "copyright": {
+      "en": "© 2026 Pham Duc — Game Designer. Built with vanilla HTML, CSS & ES6.",
+      "vi": "© 2026 Pham Duc — Game Designer. Xây dựng bằng HTML, CSS & ES6 thuần."
+    },
+    "backToTop": {
+      "en": "Back to top",
+      "vi": "Lên đầu trang"
+    }
+  },
+  "ui": {
+    "loadErrorTitle": {
+      "en": "Could not load portfolio data",
+      "vi": "Không thể tải dữ liệu portfolio"
+    },
+    "loadErrorBody": {
+      "en": "Open this site through a local HTTP server (for example, python -m http.server 8080) so the browser can fetch data/portfolio.json.",
+      "vi": "Vui lòng mở trang qua máy chủ HTTP cục bộ (ví dụ: python -m http.server 8080) để trình duyệt đọc tệp data/portfolio.json."
+    }
+  }
+}
