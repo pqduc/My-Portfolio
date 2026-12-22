@@ -1002,20 +1002,65 @@ button {
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
 }
 
+.project-icon--monogram {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #38bdf8;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.16) 0%, rgba(15, 17, 21, 0.92) 100%);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
 .project-heading-group {
   min-width: 0;
 }
 
 .project-title {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   font-size: 1.03rem;
   font-weight: 700;
   line-height: 1.28;
   color: var(--text-primary);
 }
 
+.project-meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.studio-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  line-height: 1.35;
+}
+
+.studio-tag--dcd {
+  color: #fb923c;
+  background: rgba(249, 115, 22, 0.14);
+  border-color: rgba(249, 115, 22, 0.32);
+}
+
+.studio-tag--topebox {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.34);
+}
+
 .project-studio {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
 }

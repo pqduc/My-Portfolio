@@ -349,7 +349,7 @@ function renderExperience() {
 
 function renderProjects() {
   const section = document.getElementById("projects");
-  const { sections, projectFilters, projects, topeboxCredits } = state.data;
+  const { sections, projectFilters, projects } = state.data;
   const copy = sections.projects;
 
   const filterCounts = { all: projects.length };
@@ -375,9 +375,13 @@ function renderProjects() {
     })
     .join("");
 
-  const sortedProjects = [...projects].sort(
-    (a, b) => (Number(b.downloadsCount) || 0) - (Number(a.downloadsCount) || 0)
-  );
+  const sortedProjects = [...projects].sort((a, b) => {
+    const dlDiff = (Number(b.downloadsCount) || 0) - (Number(a.downloadsCount) || 0);
+    if (dlDiff !== 0) return dlDiff;
+    const aLive = typeof a.storeUrl === "string" && a.storeUrl.trim().length > 0 ? 1 : 0;
+    const bLive = typeof b.storeUrl === "string" && b.storeUrl.trim().length > 0 ? 1 : 0;
+    return bLive - aLive;
+  });
 
   const visibleProjects =
     state.activeFilter === "all"
@@ -398,7 +402,29 @@ function renderProjects() {
           .map((project) => {
             const genreInfo = getGenreInfo(project.genreKey);
             const hasLiveUrl = typeof project.storeUrl === "string" && project.storeUrl.trim().length > 0;
-            const iconSrc = encodeAssetPath(project.icon);
+            const hasIcon = typeof project.icon === "string" && project.icon.trim().length > 0;
+            const storeButtonText = project.storeName || t(copy.storeCta);
+
+            const mediaHtml = hasIcon
+              ? `
+                <img
+                  class="project-icon"
+                  src="${encodeAssetPath(project.icon)}"
+                  alt="${escapeHtml(project.title)}"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                  decoding="async"
+                />
+              `
+              : `
+                <div class="project-icon project-icon--monogram" aria-hidden="true">
+                  ${escapeHtml(project.monogram || project.title.slice(0, 2).toUpperCase())}
+                </div>
+              `;
+
+            const studioBadgeKey = project.studioKey || "dcd";
+            const studioBadgeText = project.studioBadge || project.studio;
 
             const footerRight = hasLiveUrl
               ? `
@@ -408,7 +434,7 @@ function renderProjects() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>${escapeHtml(t(copy.storeCta))}</span>
+                  <span>${escapeHtml(storeButtonText)}</span>
                   ${ICONS.external}
                 </a>
               `
@@ -428,18 +454,15 @@ function renderProjects() {
             return `
               <article class="project-card">
                 <div class="project-head">
-                  <img
-                    class="project-icon"
-                    src="${iconSrc}"
-                    alt="${escapeHtml(project.title)}"
-                    width="64"
-                    height="64"
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  ${mediaHtml}
                   <div class="project-heading-group">
-                    <h3 class="project-title">${escapeHtml(project.title)}</h3>
-                    <div class="project-studio">${escapeHtml(project.studio)} · ${escapeHtml(t(project.role))}</div>
+                    <div class="project-title-row">
+                      <h3 class="project-title">${escapeHtml(project.title)}</h3>
+                    </div>
+                    <div class="project-meta-line">
+                      <span class="studio-tag studio-tag--${escapeHtml(studioBadgeKey)}">${escapeHtml(studioBadgeText)}</span>
+                      <span class="project-studio">${escapeHtml(t(project.role))}</span>
+                    </div>
                   </div>
                 </div>
 
@@ -466,27 +489,6 @@ function renderProjects() {
           })
           .join("")
       : `<p class="section-subtitle">${escapeHtml(t(copy.emptyState))}</p>`;
-
-  const creditsHtml = (topeboxCredits || [])
-    .map((credit) => {
-      const genreInfo = getGenreInfo(credit.genreKey);
-      return `
-        <article class="credit-card">
-          <div class="credit-top">
-            <h4 class="credit-title">${escapeHtml(credit.title)}</h4>
-            <span class="credit-studio">${escapeHtml(credit.studio)} · ${escapeHtml(t(credit.role))}</span>
-          </div>
-          <div>
-            <span class="genre-pill genre-pill--${escapeHtml(genreInfo.color)}">
-              <span class="genre-dot" aria-hidden="true"></span>
-              <span>${escapeHtml(t(credit.genreTag))}</span>
-            </span>
-          </div>
-          <p class="credit-summary">${escapeHtml(t(credit.summary))}</p>
-        </article>
-      `;
-    })
-    .join("");
 
   section.innerHTML = `
     <div class="container">
@@ -522,14 +524,6 @@ function renderProjects() {
       `
           : ""
       }
-
-      <div class="credits-block">
-        <div class="credits-header">
-          <h3 class="credits-title">${escapeHtml(t(copy.topeboxTitle))}</h3>
-          <p class="credits-subtitle">${escapeHtml(t(copy.topeboxSubtitle))}</p>
-        </div>
-        <div class="credits-grid">${creditsHtml}</div>
-      </div>
     </div>
   `;
 }

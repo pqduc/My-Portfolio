@@ -100,7 +100,7 @@
     {
       "value": { "en": "16 Titles", "vi": "16 Tựa Game" },
       "label": { "en": "2D & 3D Productions", "vi": "Dự Án 2D & 3D" },
-      "detail": { "en": "13 DCD Creative icons showcased + 3 Topebox credits", "vi": "13 dự án tại DCD Creative + 3 dự án tại Topebox" }
+      "detail": { "en": "13 DCD Creative + 3 Topebox titles on Google Play & App Store", "vi": "13 tựa game DCD Creative + 3 tựa game Topebox trên Google Play & App Store" }
     },
     {
       "value": { "en": "6 Genres", "vi": "6 Thể Loại" },
@@ -137,17 +137,12 @@
       "eyebrow": { "en": "Game Catalog", "vi": "Danh Mục Dự Án" },
       "title": { "en": "Shipped & Prototyped Projects", "vi": "Dự Án Đã Phát Hành & Thử Nghiệm" },
       "subtitle": {
-        "en": "Sorted by Google Play downloads across all 13 shipped DCD Creative titles, alongside earlier Topebox credits.",
-        "vi": "Sắp xếp theo số lượt tải trên Google Play của toàn bộ 13 tựa game DCD Creative, cùng các dự án trước đó tại Topebox."
+        "en": "All 16 titles across DCD and Topebox in one unified catalog, tagged by studio and sorted by verified store downloads.",
+        "vi": "Toàn bộ 16 dự án của DCD và Topebox trong cùng một danh sách, phân biệt bằng tag studio và sắp xếp theo lượt tải."
       },
       "storeCta": { "en": "Google Play", "vi": "Google Play" },
       "statusLive": { "en": "Live on Store", "vi": "Đang phát hành" },
       "statusArchived": { "en": "Archived / Prototype", "vi": "Lưu trữ / Prototype" },
-      "topeboxTitle": { "en": "Additional Credits at Topebox", "vi": "Dự Án Đã Tham Gia Tại Topebox" },
-      "topeboxSubtitle": {
-        "en": "Live-ops, level design, and feature spec contributions during 2023 – 07/2024.",
-        "vi": "Đóng góp về vận hành live-ops, thiết kế màn chơi và đặc tả tính năng giai đoạn 2023 – 07/2024."
-      },
       "emptyState": {
         "en": "No projects match this filter.",
         "vi": "Không có dự án nào thuộc bộ lọc này."
@@ -267,6 +262,8 @@
       "id": "ball-connect",
       "title": "Ball Connect",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Ball Connect.png",
       "filterCategory": "puzzle",
@@ -278,12 +275,15 @@
         "en": "Color-matching path connection puzzle featuring progressive grid layouts, core rule balancing, and ad-friendly session pacing.",
         "vi": "Game giải đố nối màu trên lưới với độ khó tăng tiến, cân bằng luật chơi cốt lõi và nhịp phiên chơi tối ưu hiển thị quảng cáo."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.bcn.ball.connect"
     },
     {
       "id": "jackpot-riches",
       "title": "Jackpot Riches - Casino Slots",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Jackpot Riches.png",
       "filterCategory": "slot-casino",
@@ -295,12 +295,15 @@
         "en": "Social Vegas-style slot title covering feature specs, bonus triggers, reward pacing, and live-ops event planning.",
         "vi": "Tựa game slot casino phong cách Vegas với thiết kế đặc tả tính năng, vòng thưởng bonus, nhịp phần thưởng và sự kiện live-ops."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.eg.jackpot.riches.slot"
     },
     {
       "id": "bridge-constructor",
       "title": "Bridge Constructor",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Bridge Constructor.png",
       "filterCategory": "board-casual",
@@ -312,12 +315,15 @@
         "en": "One-tap casual bridge-building challenge built around crisp timing feedback, difficulty ramps, and quick replay loops.",
         "vi": "Game casual xây cầu một chạm tập trung vào phản hồi căn thời điểm chuẩn xác, đường cong độ khó và vòng lặp chơi lại nhanh."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.brc.bridge.constructor"
     },
     {
       "id": "zen-bless",
       "title": "Zen Bless: Relaxing Puzzle",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Zen Bless.png",
       "filterCategory": "puzzle",
@@ -329,12 +335,15 @@
         "en": "Relaxing match-3 tile puzzle designed around calming pacing, clear visual onboarding, and steady retention loops.",
         "vi": "Game giải đố match-3 phong cách thư giãn, tập trung vào nhịp độ êm dịu, hướng dẫn trực quan và vòng lặp giữ chân ổn định."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.zbr.zen.bless.relaxing.puzzle"
     },
     {
       "id": "nut-sort",
       "title": "Nut sort",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Nut sort.png",
       "filterCategory": "puzzle",
@@ -346,12 +355,15 @@
         "en": "Color-sorting nut-and-bolt puzzle with escalating stack complexity, hint/undo utility design, and tactile feedback specs.",
         "vi": "Game giải đố phân loại đai ốc theo màu với độ phức tạp tăng dần, thiết kế tính năng gợi ý/hoàn tác và phản hồi thao tác mượt."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.nst.nut.sort"
     },
     {
       "id": "celestial-blast",
       "title": "Celestial Blast",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Celestial Blast.png",
       "filterCategory": "midcore-action",
@@ -363,12 +375,15 @@
         "en": "Cosmic arcade blasting game featuring weapon upgrade specs, planet destruction feedback, and snappy stage flow.",
         "vi": "Game bắn phá hành tinh phong cách arcade với hệ thống nâng cấp vũ khí, hiệu ứng phá hủy đã mắt và nhịp màn chơi nhanh."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.kns.knife.strike"
     },
     {
       "id": "planet-extinction",
       "title": "Planet Extinction",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Planet Extinction.png",
       "filterCategory": "board-casual",
@@ -380,12 +395,15 @@
         "en": "Casual cosmic destruction sandbox centered on intuitive tool unlocks, escalating spectacle, and accessible core sessions.",
         "vi": "Game mô phỏng hủy diệt hành tinh theo hướng casual với cơ chế mở khóa vũ khí trực quan, hiệu ứng mãn nhãn và phiên chơi dễ tiếp cận."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.pex.planet.extinction"
     },
     {
       "id": "ball-destroy",
       "title": "Ball Destroy",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Ball Destroy.png",
       "filterCategory": "board-casual",
@@ -397,12 +415,15 @@
         "en": "Fast arcade physics destruction concept designed for immediate pickup-and-play clarity and short-session replayability.",
         "vi": "Dự án casual phá hủy vật lý nhịp nhanh, tối ưu khả năng hiểu ngay lập tức và tạo động lực chơi lại trong phiên ngắn."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=game.bb.ball.blast"
     },
     {
       "id": "tangle-master-cat-3d",
       "title": "Tangle Master: Cat 3D",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Tangle Master.png",
       "filterCategory": "puzzle",
@@ -414,12 +435,15 @@
         "en": "3D rope-untangling puzzle with cat-themed twists, spatial knot progression, booster flow, and feature documentation.",
         "vi": "Game giải đố gỡ dây 3D chủ đề mèo với cấu trúc nút thắt không gian tăng tiến, luồng booster và đặc tả tính năng chi tiết."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.tmc.tangle.master.cat"
     },
     {
       "id": "monsters-hunt",
       "title": "Monsters Hunt",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Monsters Hunt.png",
       "filterCategory": "midcore-action",
@@ -431,12 +455,15 @@
         "en": "Action monster-hunting title focused on combat loop tuning, enemy wave pacing, and clear progression milestones.",
         "vi": "Game hành động săn quái vật tập trung tinh chỉnh vòng lặp chiến đấu, nhịp đợt quái và cột mốc nâng cấp rõ ràng."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=game.mh.monsters.hunt"
     },
     {
       "id": "state-conquer",
       "title": "State Conquer",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/State Conquer.png",
       "filterCategory": "midcore-action",
@@ -448,12 +475,15 @@
         "en": "Fast-paced territory conquest strategy game balancing unit dispatch rates, map choke points, and upgrade progression.",
         "vi": "Game chiến thuật chiếm lãnh thổ nhịp nhanh, cân bằng tốc độ điều quân, điểm nghẽn bản đồ và tiến trình nâng cấp."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=gem.bdc.brain.invasion"
     },
     {
       "id": "zolyzo-vegas-slots",
       "title": "Zolyzo: Vegas Slots",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Zolyzo.png",
       "filterCategory": "slot-casino",
@@ -466,12 +496,15 @@
         "en": "Social slot experience spanning themed machine concepts, progression chests, daily challenges, and UI/UX wireframes.",
         "vi": "Trải nghiệm slot casino đa chủ đề với hệ thống rương tiến trình, thử thách hằng ngày và wireframe UI/UX đồng bộ."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.zolyzo.vegasslots&gl=us"
     },
     {
       "id": "block-puzzle",
       "title": "Block Puzzle: Combo Puzzle",
       "studio": "DCD Creative",
+      "studioKey": "dcd",
+      "studioBadge": "DCD",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
       "icon": "assets/projects/Block Puzzle.png",
       "filterCategory": "board-casual",
@@ -483,47 +516,67 @@
         "en": "Classic grid board puzzle emphasizing combo clear scoring, piece-generation fairness, and clean HUD usability.",
         "vi": "Game xếp khối trên bàn cờ lưới chú trọng điểm combo, thuật toán sinh mảnh hợp lý và giao diện HUD gọn gàng dễ đọc."
       },
+      "storeName": "Google Play",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.block.puzzle.combo.puzzle"
-    }
-  ],
-  "topeboxCredits": [
+    },
     {
       "id": "gun-and-dungeon",
       "title": "Gun & Dungeon",
       "studio": "Topebox",
+      "studioKey": "topebox",
+      "studioBadge": "Topebox",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "assets/projects/Gun & Dungeon.png",
+      "filterCategory": "midcore-action",
       "genreKey": "midcore",
       "genreTag": { "en": "RPG — GD Operations", "vi": "RPG — Vận hành GD" },
+      "downloadsCount": 0,
+      "highlight": { "en": "4.6★ App Store", "vi": "4.6★ App Store" },
       "summary": {
         "en": "Supported live operations, reward/IAP configuration, and feature tracking specifications across product updates.",
         "vi": "Tham gia vận hành live-ops, cấu hình phần thưởng/IAP và tài liệu tracking tính năng qua các bản cập nhật."
       },
-      "storeUrl": ""
+      "storeName": "App Store",
+      "storeUrl": "https://apps.apple.com/vn/app/gun-dungeons/id1580536707?l=vi"
     },
     {
       "id": "mimiland",
       "title": "Mimiland",
       "studio": "Topebox",
+      "studioKey": "topebox",
+      "studioBadge": "Topebox",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "",
+      "monogram": "ML",
+      "filterCategory": "midcore-action",
       "genreKey": "midcore",
       "genreTag": { "en": "MMORPG / Social", "vi": "MMORPG / Social" },
+      "downloadsCount": 0,
       "summary": {
         "en": "Contributed feature specs, cross-team alignment with art and engineering, and structured milestone handoffs.",
         "vi": "Đóng góp đặc tả tính năng, đồng bộ tiến độ giữa mỹ thuật và kỹ thuật cùng bàn giao milestone bài bản."
       },
+      "storeName": "",
       "storeUrl": ""
     },
     {
       "id": "infinity-sky",
       "title": "Infinity Sky",
       "studio": "Topebox",
+      "studioKey": "topebox",
+      "studioBadge": "Topebox",
       "role": { "en": "Game Designer", "vi": "Game Designer" },
+      "icon": "",
+      "monogram": "IS",
+      "filterCategory": "board-casual",
       "genreKey": "casual",
       "genreTag": { "en": "Midcore / Casual", "vi": "Midcore / Casual" },
+      "downloadsCount": 0,
       "summary": {
         "en": "Designed levels, tuned stage difficulty progression, and coordinated feature handoffs with engineering and QA.",
         "vi": "Thiết kế màn chơi, tinh chỉnh đường cong độ khó và phối hợp bàn giao tính năng cùng đội ngũ kỹ thuật và QA."
       },
+      "storeName": "",
       "storeUrl": ""
     }
   ],
