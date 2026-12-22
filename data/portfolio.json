@@ -680,7 +680,7 @@
       "locationLabel": { "en": "Location", "vi": "Khu vực" }
     },
     "form": {
-      "endpoint": "https://formsubmit.co/ajax/oneduc18999@gmail.com",
+      "endpoint": "https://script.google.com/macros/s/AKfycbxcsr8NxecHYDLMVpU9VGbJiNx5Do1iv_bvvTh0akhck78yYVwzZ_P9P7um-qF8l4bI/exec",
       "title": { "en": "Send Me an Email", "vi": "Gửi Mail cho tôi" },
       "subtitle": {
         "en": "Send a message straight to my inbox (oneduc18999@gmail.com) directly from this form.",
@@ -738,13 +738,9 @@
           "en": "Email sent successfully to oneduc18999@gmail.com! Thank you for reaching out.",
           "vi": "Đã gửi mail thành công đến oneduc18999@gmail.com! Cảm ơn bạn đã liên hệ."
         },
-        "needsActivation": {
-          "en": "First-time setup: open oneduc18999@gmail.com (check Spam too), click 'Activate Form', then press SEND again.",
-          "vi": "Cần kích hoạt lần đầu: hãy mở Gmail oneduc18999@gmail.com (kiểm tra cả mục Spam), bấm 'Activate Form' rồi gửi lại."
-        },
         "sendError": {
           "en": "Could not send right now. Please try again or email oneduc18999@gmail.com directly.",
-          "vi": "Không thể gửi lúc này. Vui lòng thử lại hoặc gửi trực tiếp tới oneduc18999@gmail.com."
+          "vi": "Gửi mail thất bại lúc này. Vui lòng thử lại hoặc gửi trực tiếp tới oneduc18999@gmail.com."
         }
       }
     }

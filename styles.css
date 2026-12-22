@@ -1502,17 +1502,29 @@ button {
 }
 
 .form-status-banner {
-  padding: 11px 14px;
+  padding: 12px 14px;
   border-radius: var(--radius-sm);
   font-size: 0.86rem;
   font-weight: 500;
   line-height: 1.5;
 }
 
+.form-status-banner.is-sending {
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  color: #7dd3fc;
+}
+
 .form-status-banner.is-success {
-  background: rgba(34, 197, 94, 0.12);
-  border: 1px solid rgba(34, 197, 94, 0.34);
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.4);
   color: #4ade80;
+}
+
+.form-status-banner.is-error {
+  background: rgba(248, 113, 113, 0.14);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  color: #fca5a5;
 }
 
 /* Footer */

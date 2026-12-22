@@ -47,7 +47,7 @@ All profile information, stats, work experience, genre legend colors, projects, 
   - Valid `genreKey` color values (matched to `genreLegend`): `"puzzle"`, `"board"`, `"casual"`, `"bingo"`, `"midcore"`, `"casino"`, `"qa"`.
   - **Live vs. Archived/Prototype titles:** Set `"storeUrl"` to a verified live store URL to render a **Google Play** link button. Leave `"storeUrl": ""` for delisted or prototype titles so the card displays an archived/prototype status with no external link.
   - **Download sorting:** Projects are automatically sorted in descending order by `downloadsCount` (paired with `downloadsLabel` for display).
-- **Direct Email Contact Form:** Submitting the contact form sends a `POST` request to `contact.form.endpoint` (`https://formsubmit.co/ajax/oneduc18999@gmail.com`). On the very first submission after publishing, FormSubmit emails `oneduc18999@gmail.com` a one-time activation link; once confirmed, all future submissions are delivered directly to your inbox.
+- **Direct Email Contact Form:** Submitting the contact form sends a `POST` request (`text/plain;charset=utf-8` JSON payload) to the Google Apps Script Web App URL in `contact.form.endpoint`, which uses `MailApp.sendEmail` to deliver directly to `oneduc18999@gmail.com` with `replyTo` set to the sender's email.
 
 ---
 

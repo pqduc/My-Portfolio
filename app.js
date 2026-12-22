@@ -603,11 +603,11 @@ function renderContact() {
   const emailErr = state.fieldErrors.email ? t(form.fieldErrors[state.fieldErrors.email]) : "";
   const messageErr = state.fieldErrors.message ? t(form.fieldErrors[state.fieldErrors.message]) : "";
   const statusBannerText =
-    state.formStatus.type === "success" && state.formStatus.key
+    state.formStatus.type && state.formStatus.key
       ? t(form.statusNotices[state.formStatus.key])
       : "";
   const statusBannerHtml = statusBannerText
-    ? `<div class="form-status-banner is-success" id="form-status-banner" role="status" aria-live="polite">${escapeHtml(statusBannerText)}</div>`
+    ? `<div class="form-status-banner is-${escapeHtml(state.formStatus.type)}" id="form-status-banner" role="status" aria-live="polite">${escapeHtml(statusBannerText)}</div>`
     : `<div class="form-status-banner" id="form-status-banner" role="status" aria-live="polite" hidden></div>`;
 
   section.innerHTML = `
@@ -984,9 +984,9 @@ function updateStatusBanner(type, key) {
   state.formStatus = { type, key };
   const banner = document.getElementById("form-status-banner");
   if (!banner) return;
-  if (type === "success" && key) {
+  if (type && key) {
     banner.textContent = t(state.data.contact.form.statusNotices[key]);
-    banner.className = "form-status-banner is-success";
+    banner.className = `form-status-banner is-${type}`;
     banner.hidden = false;
   } else {
     banner.textContent = "";
@@ -1001,48 +1001,55 @@ async function sendDirectEmail(honeypotValue) {
   }
 
   const formConfig = state.data.contact.form;
-  const endpoint =
-    formConfig.endpoint || `https://formsubmit.co/ajax/${encodeURIComponent(state.data.profile.email)}`;
+  const endpoint = String(formConfig.endpoint || "").trim();
   const { name, email, company, message } = state.formDraft;
-  const senderLine = company.trim() ? `${name.trim()} (${company.trim()})` : name.trim();
+
+  if (!endpoint) {
+    updateStatusBanner("error", "sendError");
+    showToast(t(formConfig.statusNotices.sendError), "error");
+    return;
+  }
 
   state.isSending = true;
   updateSendButtonState();
-  updateStatusBanner("", "");
+  updateStatusBanner("sending", "sending");
   showToast(t(formConfig.statusNotices.sending), "info");
 
   try {
+    const isAppsScript = endpoint.includes("script.google.com");
+    const payload = isAppsScript
+      ? {
+          name: name.trim(),
+          email: email.trim(),
+          company: company.trim() || "—",
+          message: message.trim()
+        }
+      : {
+          name: name.trim(),
+          email: email.trim(),
+          company: company.trim() || "—",
+          message: message.trim(),
+          _subject: `Portfolio Message — ${name.trim()}`,
+          _replyto: email.trim(),
+          _captcha: "false",
+          _template: "table"
+        };
+
     const response = await fetch(endpoint, {
       method: "POST",
-      referrerPolicy: "origin",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json"
-      },
-      body: JSON.stringify({
-        name: name.trim(),
-        email: email.trim(),
-        company: company.trim() || "—",
-        message: message.trim(),
-        _subject: `Portfolio Message — ${senderLine}`,
-        _replyto: email.trim(),
-        _captcha: "false",
-        _template: "table"
-      })
+      headers: isAppsScript
+        ? { "Content-Type": "text/plain;charset=utf-8" }
+        : { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload)
     });
 
     const result = await response.json().catch(() => ({}));
-    const ok = response.ok && (result.success === true || result.success === "true");
+    const ok =
+      response.ok &&
+      (result.ok === true || result.success === true || result.success === "true");
 
     if (!ok) {
-      const serverMsg = String(result.message || "");
-      if (/activat/i.test(serverMsg)) {
-        state.isSending = false;
-        updateSendButtonState();
-        showToast(t(formConfig.statusNotices.needsActivation), "warning");
-        return;
-      }
-      throw new Error(serverMsg || `HTTP ${response.status}`);
+      throw new Error(String(result.error || result.message || `HTTP ${response.status}`));
     }
 
     state.formDraft = { name: "", email: "", company: "", message: "" };
@@ -1054,6 +1061,7 @@ async function sendDirectEmail(honeypotValue) {
   } catch {
     state.isSending = false;
     updateSendButtonState();
+    updateStatusBanner("error", "sendError");
     showToast(t(formConfig.statusNotices.sendError), "error");
   }
 }
@@ -1147,7 +1155,7 @@ function setupEvents() {
     const fieldName = target.name;
     if (fieldName in state.formDraft) {
       state.formDraft[fieldName] = target.value;
-      if (state.formStatus.type === "success") {
+      if (state.formStatus.type) {
         updateStatusBanner("", "");
       }
       if (fieldName in state.fieldErrors && state.fieldErrors[fieldName]) {
