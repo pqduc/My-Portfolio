@@ -738,6 +738,10 @@
           "en": "Email sent successfully to oneduc18999@gmail.com! Thank you for reaching out.",
           "vi": "Đã gửi mail thành công đến oneduc18999@gmail.com! Cảm ơn bạn đã liên hệ."
         },
+        "needsActivation": {
+          "en": "First-time setup: open oneduc18999@gmail.com (check Spam too), click 'Activate Form', then press SEND again.",
+          "vi": "Cần kích hoạt lần đầu: hãy mở Gmail oneduc18999@gmail.com (kiểm tra cả mục Spam), bấm 'Activate Form' rồi gửi lại."
+        },
         "sendError": {
           "en": "Could not send right now. Please try again or email oneduc18999@gmail.com directly.",
           "vi": "Không thể gửi lúc này. Vui lòng thử lại hoặc gửi trực tiếp tới oneduc18999@gmail.com."

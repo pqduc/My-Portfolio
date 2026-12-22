@@ -1014,6 +1014,7 @@ async function sendDirectEmail(honeypotValue) {
   try {
     const response = await fetch(endpoint, {
       method: "POST",
+      referrerPolicy: "origin",
       headers: {
         "Content-Type": "application/json",
         Accept: "application/json"
@@ -1034,7 +1035,14 @@ async function sendDirectEmail(honeypotValue) {
     const ok = response.ok && (result.success === true || result.success === "true");
 
     if (!ok) {
-      throw new Error(result.message || `HTTP ${response.status}`);
+      const serverMsg = String(result.message || "");
+      if (/activat/i.test(serverMsg)) {
+        state.isSending = false;
+        updateSendButtonState();
+        showToast(t(formConfig.statusNotices.needsActivation), "warning");
+        return;
+      }
+      throw new Error(serverMsg || `HTTP ${response.status}`);
     }
 
     state.formDraft = { name: "", email: "", company: "", message: "" };
