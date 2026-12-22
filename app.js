@@ -417,11 +417,7 @@ function renderProjects() {
                   decoding="async"
                 />
               `
-              : `
-                <div class="project-icon project-icon--monogram" aria-hidden="true">
-                  ${escapeHtml(project.monogram || project.title.slice(0, 2).toUpperCase())}
-                </div>
-              `;
+              : "";
 
             const studioBadgeKey = project.studioKey || "dcd";
             const studioBadgeText = project.studioBadge || project.studio;

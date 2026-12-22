@@ -1002,18 +1002,6 @@ button {
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
 }
 
-.project-icon--monogram {
-  display: grid;
-  place-items: center;
-  font-family: var(--font-mono);
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #38bdf8;
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.16) 0%, rgba(15, 17, 21, 0.92) 100%);
-  border-color: rgba(56, 189, 248, 0.3);
-}
-
 .project-heading-group {
   min-width: 0;
 }
